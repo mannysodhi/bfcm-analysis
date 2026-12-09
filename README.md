@@ -6,6 +6,8 @@
 
 ![Dashboard](figures/dashboard.png)
 
+**[50-second walkthrough video](figures/bfcm_walkthrough_final.mp4)**
+
 ## Question
 As a shopper, which day should I focus on in 2027, Black Friday or Cyber Monday, and for which kinds of items?
 
@@ -39,6 +41,14 @@ sql/         00_load.sql, 01_queries.sql
 notebooks/   01_analysis.ipynb
 figures/     chart images + dashboard.png
 ```
+
+## Charts
+Built in Python (pandas, matplotlib) in `notebooks/01_analysis.ipynb`, styled to match the dashboard.
+
+![Online spend by day](figures/01_spend_by_year.png)
+![Cyber Monday share](figures/02_cm_share.png)
+![Adobe vs Salesforce](figures/03_adobe_vs_salesforce.png)
+![Best day by category](figures/04_best_day_grid.png)
 
 ## Findings
 1. Cyber Monday's share of Black Friday + Cyber Monday online spend fell from 56.7% to 54.4% (2017-2026), with three straight years of decline since 2023. (sql/01_queries.sql, Q3)

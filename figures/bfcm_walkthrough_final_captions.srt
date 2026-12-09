@@ -1,0 +1,80 @@
+1
+00:00:00,350 --> 00:00:02,450
+Black Friday or Cyber Monday?
+
+2
+00:00:02,450 --> 00:00:05,160
+I looked at ten years of online sales data,
+
+3
+00:00:05,160 --> 00:00:08,000
+and the answer depends on what’s in your cart.
+
+4
+00:00:08,000 --> 00:00:10,340
+Cyber Monday is still bigger online,
+
+5
+00:00:10,340 --> 00:00:12,310
+but its share has slipped
+
+6
+00:00:12,310 --> 00:00:16,240
+three years in a row, down to 54.4%.
+
+7
+00:00:17,300 --> 00:00:20,420
+And the two biggest trackers disagree.
+
+8
+00:00:20,420 --> 00:00:23,200
+Adobe says Cyber Monday wins.
+
+9
+00:00:23,200 --> 00:00:27,360
+Salesforce says Black Friday wins,
+
+10
+00:00:27,360 --> 00:00:30,090
+every year since 2024.
+
+11
+00:00:30,090 --> 00:00:31,180
+Only two categories
+
+12
+00:00:31,180 --> 00:00:33,420
+have a reliable best day:
+
+13
+00:00:33,420 --> 00:00:35,860
+TVs on Black Friday,
+
+14
+00:00:35,860 --> 00:00:39,250
+and electronics on Cyber Monday.
+
+15
+00:00:39,250 --> 00:00:41,670
+So my 2027 plan:
+
+16
+00:00:41,670 --> 00:00:43,790
+buy TVs on Friday,
+
+17
+00:00:43,790 --> 00:00:46,420
+and electronics on Monday,
+
+18
+00:00:46,420 --> 00:00:47,800
+and start checking prices
+
+19
+00:00:47,800 --> 00:00:49,330
+for the other categories
+
+20
+00:00:49,330 --> 00:00:51,300
+on Thanksgiving.
+
